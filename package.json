@@ -15,11 +15,11 @@
   "private": true,
   "packageManager": "pnpm@12.4.2",
   "dependencies": {
-    "@angular/common": "^22.3.0",
-    "@angular/compiler": "^22.3.0",
-    "@angular/core": "^22.3.0",
-    "@angular/forms": "^22.3.0",
-    "@angular/platform-browser": "^22.3.0",
+    "@angular/common": "^22.3.2",
+    "@angular/compiler": "^22.3.2",
+    "@angular/core": "^22.3.2",
+    "@angular/forms": "^22.3.2",
+    "@angular/platform-browser": "^22.3.2",
     "@captains-chest/material-symbols-rounded-icons": "^3.1.0",
     "@captains-chest/material-symbols-rounded-icons-filled": "^3.1.0",
     "rxjs": "~7.8.0",
@@ -28,7 +28,7 @@
   "devDependencies": {
     "@angular/build": "^22.3.0",
     "@angular/cli": "^22.3.0",
-    "@angular/compiler-cli": "^22.3.0",
+    "@angular/compiler-cli": "^22.3.2",
     "typescript": "~6.0.2",
     "vite-plus": "catalog:"
   }
